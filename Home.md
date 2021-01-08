@@ -1,11 +1,14 @@
 Welcome to the PSAIMS wiki! This wiki is primarily aimed at engineers building or making contributions to PSAIMS.
 
-## Index of Sections.
+## Index of Sections
+
 - [Functional requirements](Functional-Requirements)
 - [Non Functional Requirements](Non-Functional-Requirements)
 
 ## Community
+
 Join the developers and have chat using the following link.
+
 1. [Kakoti, Marlon David](mailto:marlon24david@gmail.com?subject=PSAIMS-Help)
 2. [Maswi, Mussa Raphael](https://twitter.com/maswimrt)
 3. [Kilasala, Triphonia Shangwe]()
