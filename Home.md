@@ -2,7 +2,7 @@ Welcome to the PSAIMS wiki! This wiki is primarily aimed at engineers building o
 
 ## Index of Sections
 
-- [Project Proposal](Proposal/proposal.md)
+- [Project Proposal](Proposal)
 - [Functional requirements](Functional-Requirements)
 - [Non Functional Requirements](Non-Functional-Requirements)
 - [Project Tasks](Tasks/tasks.md)
