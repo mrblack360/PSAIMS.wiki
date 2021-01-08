@@ -25,7 +25,7 @@
    - Select Data Storage Formats
    - Develop Physical Entity Relationship Diagram
    
-**3. System Implemenation**
+**3. System Implementation**
  - Writing System Program
  - Installation of System Software
  
@@ -37,5 +37,5 @@
   - Writting [System Documentation]()
   
 ### Task Dependency and Critical Path
-The dependency among project tasks as well a s expected time in which PSAIMS projects will be completed is elaborated in the following *gantt chart*.
-![Gantt Chart](ganttChart.png)
+The dependency among project tasks as well as expected time in which PSAIMS projects will be completed is elaborated in the following *gantt chart*.
+![Gantt Chart](https://github.com/mrblack360/PSAIMS/blob/main/Tasks/ganttChart.png)
