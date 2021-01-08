@@ -5,8 +5,8 @@ Welcome to the PSAIMS wiki! This wiki is primarily aimed at engineers building o
 - [Project Proposal](Proposal)
 - [Functional requirements](Functional-Requirements)
 - [Non Functional Requirements](Non-Functional-Requirements)
-- [Project Tasks](Tasks/tasks.md)
-- [Project Risks](Risks/index.md)
+- [Project Tasks](Tasks)
+- [Project Risks](Risks)
 
 ## Community
 
